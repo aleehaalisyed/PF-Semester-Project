@@ -1,10 +1,4 @@
-// ============================================================
-//  Name:        <Your Name>
-//  Student-ID:  26020xxxx
-//  Section:     <Section #>
-//
 //  Task 1: Leaderboard & File Handling (Implementation)
-// ============================================================
 
 #include "task1_leaderboard.h"
 #include <fstream>
